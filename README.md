@@ -57,6 +57,8 @@ go run ./toys/glyphgen --word Qurwenya --out scratch/qurwenya.svg
 - **[zopa-terrain](./toys/zopa-terrain)** — a topographic negotiation toy: drag
   four sliders to morph a ZOPA/BATNA terrain with a live Nash-fairness peak
   (single-file HTML + p5.js).
+- **[telltale](./toys/telltale)** — try to type like a fair coin. Seven
+  predictors bet on your next keystroke and show you your tell (Go).
 - **[dilemma](./toys/dilemma)** — an iterated Prisoner's Dilemma tournament:
   classic strategies (TFT, grudger, joss, pavlov, …) compete round-robin
   (Python, stdlib only).
