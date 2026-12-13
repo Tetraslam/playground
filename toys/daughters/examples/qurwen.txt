@@ -1,0 +1,37 @@
+daughters · seed 'qurwen' · 6 languages · 40 words
+
+the true history (hidden from the reconstruction)
+*Proto-Qurwenyan
+├─ [s f > h h / _#]  ┐
+│  ├─ [eɪ aʊ > iː oː]  [h > ∅]  ┐
+│  │  ├─ [n > m ŋ / _[lab vel]]  Qretle
+│  │  └─ [b d g > v ð ɣ / V_V]  [n > m ŋ / _[lab vel]]  Byuthoth
+│  └─ [[−son] > ∅ / #_C]  [θ ð > f v]  Yeire
+└─ [V > ∅ / VC_CV]  [ɛ > e]  ┐
+   ├─ [θ ð > s v]  [j > ʒ]  [Vː > V]  ┐
+   │  ├─ [h > ∅]  Authpya
+   │  └─ [eɪ aʊ > e o]  [n > m ŋ / _[lab vel]]  Sruna
+   └─ [r > l]  [n m > ∅ ∅ / _#]  Doa
+
+         *truth      Qretle     Byuthoth   Yeire      Authpya    Sruna      Doa         *reconstructed
+water    *sleθaʊ     sleθoː     sleθoː     lefaʊ      slesaʊ     sleso      sleθaʊ      *sleθaʊ  ✓
+fire     *rinku      riŋku      riŋku      rinku      rinku      riŋku      linku       *rinku  ✓
+stone    *vultoʃ     vultoʃ     vultoʃ     vultoʃ     vultoʃ     vultoʃ     vultoʃ      *vultoʃ  ✓
+moth     *izribja    izribja    izribja    izribja    izribʒa    izribʒa    izlibja     *izribja  ✓
+star     *viːnxem    viːŋxem    viːŋxem    viːnxem    vinxem     viŋxem     viːnxe      *viːnxem  ✓
+river    *lixos      lixo       lixo       lixoh      lixos      lixos      lixos       *lixos  ✓
+ash      *vɛsheθqro  vɛseθqro   vɛseθqro   vɛshefqro  vesesqro   veshesqro  vesheθqlo   *vɛsheθqro  ✓
+bone     *aʊlkaxaʊn  oːlkaxoːn  oːlkaxoːn  aʊlkaxaʊn  aʊlkaxaʊn  olkaxon    aʊlkaxaʊ    *aʊlkaxaʊn  ✓
+eye      *xilhut     xilut      xilut      xilhut     xilut      xilhut     xilhut      *xilhut  ✓
+hand     *tue        tue        tue        tue        tue        tue        tue         *tue  ✓
+blood    *qovwu      qovwu      qovwu      qovwu      qovwu      qovwu      qovwu       *qovwu  ✓
+moon     *ninxveʃkre niŋxveʃkre niŋxveʃkre ninxveʃkre ninxveʃkre niŋxveʃkre ninxveʃkle  *ninxveʃkre  ✓
+night    *θimθkel    θimθkel    θimθkel    fimfkel    simskel    simskel    θimθkel     *θimθkel  ✓
+salt     *ʃluziʃwa   ʃluziʃwa   ʃluziʃwa   luziʃwa    ʃluziʃwa   ʃluziʃwa   ʃluziʃwa    *ʃluziʃwa  ✓
+wind     *daxaθ      daxaθ      daxaθ      daxaf      daxas      daxas      daxaθ       *daxaθ  ✓
+tree     *iːslaxʃeɪ  iːslaxʃiː  iːslaxʃiː  iːslaxʃeɪ  islaxʃeɪ   islaxʃe    iːslaxʃeɪ   *iːslaxʃeɪ  ✓
+… 24 more
+
+family tree   4/4 clades recovered (parsimony + directional rooting)
+comparative    100% words exact · 100.0% segments  (inferred tree + Sankoff)
+majority vote   92% words exact · 99.7% segments  (baseline)

@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1352" viewBox="0 0 1600 1352">
+<defs><pattern id="g" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="1" height="1" fill="#2a262b"/><rect x="2" y="2" width="1" height="1" fill="#252226"/></pattern></defs>
+<rect width="1600" height="1352" fill="#1b191c"/><rect width="1600" height="1352" fill="url(#g)"/>
+<style>text{font-family:"DejaVu Sans Mono",monospace}</style>
+<text x="60" y="78" fill="#e9e2dc" font-size="44" letter-spacing="2">daughters</text>
+<text x="62" y="112" fill="#8a8590" font-size="16">one Qurwenyan proto-language, 6 descendants, 40 cognate sets · seed “qurwen”</text>
+<path d="M150,449 V311 H367" stroke="#c48b9f" stroke-opacity="0.75" stroke-width="2" fill="none"/>
+<text x="164" y="303" fill="#8a8590" font-size="12">s f &gt; h h / _#</text>
+<path d="M150,449 V587 H367" stroke="#c48b9f" stroke-opacity="0.75" stroke-width="2" fill="none"/>
+<text x="164" y="564" fill="#8a8590" font-size="12">V &gt; ∅ / VC_CV</text>
+<text x="164" y="579" fill="#8a8590" font-size="12">ɛ &gt; e</text>
+<circle cx="150" cy="449" r="6" fill="#c48b9f"/>
+<path d="M367,311 V242 H583" stroke="#c48b9f" stroke-opacity="0.75" stroke-width="2" fill="none"/>
+<text x="381" y="219" fill="#8a8590" font-size="12">eɪ aʊ &gt; iː oː</text>
+<text x="381" y="234" fill="#8a8590" font-size="12">h &gt; ∅</text>
+<path d="M367,311 V380 H800" stroke="#c48b9f" stroke-opacity="0.75" stroke-width="2" fill="none"/>
+<text x="381" y="357" fill="#8a8590" font-size="12">[−son] &gt; ∅ / #_C</text>
+<text x="381" y="372" fill="#8a8590" font-size="12">θ ð &gt; f v</text>
+<circle cx="367" cy="311" r="4" fill="#c48b9f"/>
+<path d="M583,242 V196 H800" stroke="#c48b9f" stroke-opacity="0.75" stroke-width="2" fill="none"/>
+<text x="597" y="188" fill="#8a8590" font-size="12">n &gt; m ŋ / _[lab vel]</text>
+<path d="M583,242 V288 H800" stroke="#c48b9f" stroke-opacity="0.75" stroke-width="2" fill="none"/>
+<text x="597" y="265" fill="#8a8590" font-size="12">b d g &gt; v ð ɣ / V_V</text>
+<text x="597" y="280" fill="#8a8590" font-size="12">n &gt; m ŋ / _[lab vel]</text>
+<circle cx="583" cy="242" r="4" fill="#c48b9f"/>
+<circle cx="800" cy="196" r="4" fill="#c48b9f"/>
+<circle cx="800" cy="288" r="4" fill="#c48b9f"/>
+<circle cx="800" cy="380" r="4" fill="#c48b9f"/>
+<path d="M367,587 V518 H583" stroke="#c48b9f" stroke-opacity="0.75" stroke-width="2" fill="none"/>
+<text x="381" y="480" fill="#8a8590" font-size="12">θ ð &gt; s v</text>
+<text x="381" y="495" fill="#8a8590" font-size="12">j &gt; ʒ</text>
+<text x="381" y="510" fill="#8a8590" font-size="12">Vː &gt; V</text>
+<path d="M367,587 V656 H800" stroke="#c48b9f" stroke-opacity="0.75" stroke-width="2" fill="none"/>
+<text x="381" y="633" fill="#8a8590" font-size="12">r &gt; l</text>
+<text x="381" y="648" fill="#8a8590" font-size="12">n m &gt; ∅ ∅ / _#</text>
+<circle cx="367" cy="587" r="4" fill="#c48b9f"/>
+<path d="M583,518 V472 H800" stroke="#c48b9f" stroke-opacity="0.75" stroke-width="2" fill="none"/>
+<text x="597" y="464" fill="#8a8590" font-size="12">h &gt; ∅</text>
+<path d="M583,518 V564 H800" stroke="#c48b9f" stroke-opacity="0.75" stroke-width="2" fill="none"/>
+<text x="597" y="541" fill="#8a8590" font-size="12">eɪ aʊ &gt; e o</text>
+<text x="597" y="556" fill="#8a8590" font-size="12">n &gt; m ŋ / _[lab vel]</text>
+<circle cx="583" cy="518" r="4" fill="#c48b9f"/>
+<circle cx="800" cy="472" r="4" fill="#c48b9f"/>
+<circle cx="800" cy="564" r="4" fill="#c48b9f"/>
+<circle cx="800" cy="656" r="4" fill="#c48b9f"/>
+<text x="138" y="454" fill="#c48b9f" font-size="15" text-anchor="end">*proto</text>
+<text x="970" y="146" fill="#8a8590" font-size="12">water</text>
+<text x="1047" y="146" fill="#8a8590" font-size="12">fire</text>
+<text x="1114" y="146" fill="#8a8590" font-size="12">stone</text>
+<text x="1191" y="146" fill="#8a8590" font-size="12">moth</text>
+<text x="1276" y="146" fill="#8a8590" font-size="12">star</text>
+<text x="818" y="203" fill="#d8a7b1" font-size="22">Qretle</text>
+<text x="970" y="202" fill="#e9e2dc" font-size="15" opacity="0.85">sleθoː</text>
+<text x="1047" y="202" fill="#e9e2dc" font-size="15" opacity="0.85">riŋku</text>
+<text x="1114" y="202" fill="#e9e2dc" font-size="15" opacity="0.85">vultoʃ</text>
+<text x="1191" y="202" fill="#e9e2dc" font-size="15" opacity="0.85">izribja</text>
+<text x="1276" y="202" fill="#e9e2dc" font-size="15" opacity="0.85">viːŋxem</text>
+<text x="818" y="295" fill="#d8a7b1" font-size="22">Byuthoth</text>
+<text x="970" y="294" fill="#e9e2dc" font-size="15" opacity="0.85">sleθoː</text>
+<text x="1047" y="294" fill="#e9e2dc" font-size="15" opacity="0.85">riŋku</text>
+<text x="1114" y="294" fill="#e9e2dc" font-size="15" opacity="0.85">vultoʃ</text>
+<text x="1191" y="294" fill="#e9e2dc" font-size="15" opacity="0.85">izribja</text>
+<text x="1276" y="294" fill="#e9e2dc" font-size="15" opacity="0.85">viːŋxem</text>
+<text x="818" y="387" fill="#d8a7b1" font-size="22">Yeire</text>
+<text x="970" y="386" fill="#e9e2dc" font-size="15" opacity="0.85">lefaʊ</text>
+<text x="1047" y="386" fill="#e9e2dc" font-size="15" opacity="0.85">rinku</text>
+<text x="1114" y="386" fill="#e9e2dc" font-size="15" opacity="0.85">vultoʃ</text>
+<text x="1191" y="386" fill="#e9e2dc" font-size="15" opacity="0.85">izribja</text>
+<text x="1276" y="386" fill="#e9e2dc" font-size="15" opacity="0.85">viːnxem</text>
+<text x="818" y="479" fill="#d8a7b1" font-size="22">Authpya</text>
+<text x="970" y="478" fill="#e9e2dc" font-size="15" opacity="0.85">slesaʊ</text>
+<text x="1047" y="478" fill="#e9e2dc" font-size="15" opacity="0.85">rinku</text>
+<text x="1114" y="478" fill="#e9e2dc" font-size="15" opacity="0.85">vultoʃ</text>
+<text x="1191" y="478" fill="#e9e2dc" font-size="15" opacity="0.85">izribʒa</text>
+<text x="1276" y="478" fill="#e9e2dc" font-size="15" opacity="0.85">vinxem</text>
+<text x="818" y="571" fill="#d8a7b1" font-size="22">Sruna</text>
+<text x="970" y="570" fill="#e9e2dc" font-size="15" opacity="0.85">sleso</text>
+<text x="1047" y="570" fill="#e9e2dc" font-size="15" opacity="0.85">riŋku</text>
+<text x="1114" y="570" fill="#e9e2dc" font-size="15" opacity="0.85">vultoʃ</text>
+<text x="1191" y="570" fill="#e9e2dc" font-size="15" opacity="0.85">izribʒa</text>
+<text x="1276" y="570" fill="#e9e2dc" font-size="15" opacity="0.85">viŋxem</text>
+<text x="818" y="663" fill="#d8a7b1" font-size="22">Doa</text>
+<text x="970" y="662" fill="#e9e2dc" font-size="15" opacity="0.85">sleθaʊ</text>
+<text x="1047" y="662" fill="#e9e2dc" font-size="15" opacity="0.85">linku</text>
+<text x="1114" y="662" fill="#e9e2dc" font-size="15" opacity="0.85">vultoʃ</text>
+<text x="1191" y="662" fill="#e9e2dc" font-size="15" opacity="0.85">izlibja</text>
+<text x="1276" y="662" fill="#e9e2dc" font-size="15" opacity="0.85">viːnxe</text>
+<line x1="60" x2="1540" y1="732" y2="732" stroke="#8a8590" stroke-opacity="0.4"/>
+<text x="60" y="772" fill="#8a8590" font-size="14">gloss</text><text x="200" y="772" fill="#8a8590" font-size="14">truth</text><text x="400" y="772" fill="#8a8590" font-size="14">reconstructed blind</text><text x="700" y="772" fill="#8a8590" font-size="14">reflexes</text>
+<text x="60" y="804" fill="#8a8590" font-size="16">water</text>
+<text x="200" y="804" fill="#d8a7b1" font-size="18">*sleθaʊ</text>
+<text x="400" y="804" fill="#9fb8a3" font-size="18">*sleθaʊ ✓</text>
+<text x="700" y="804" fill="#e9e2dc" font-size="15" opacity="0.7">sleθoː  sleθoː  lefaʊ  slesaʊ  sleso  sleθaʊ</text>
+<text x="60" y="834" fill="#8a8590" font-size="16">fire</text>
+<text x="200" y="834" fill="#d8a7b1" font-size="18">*rinku</text>
+<text x="400" y="834" fill="#9fb8a3" font-size="18">*rinku ✓</text>
+<text x="700" y="834" fill="#e9e2dc" font-size="15" opacity="0.7">riŋku  riŋku  rinku  rinku  riŋku  linku</text>
+<text x="60" y="864" fill="#8a8590" font-size="16">stone</text>
+<text x="200" y="864" fill="#d8a7b1" font-size="18">*vultoʃ</text>
+<text x="400" y="864" fill="#9fb8a3" font-size="18">*vultoʃ ✓</text>
+<text x="700" y="864" fill="#e9e2dc" font-size="15" opacity="0.7">vultoʃ  vultoʃ  vultoʃ  vultoʃ  vultoʃ  vultoʃ</text>
+<text x="60" y="894" fill="#8a8590" font-size="16">moth</text>
+<text x="200" y="894" fill="#d8a7b1" font-size="18">*izribja</text>
+<text x="400" y="894" fill="#9fb8a3" font-size="18">*izribja ✓</text>
+<text x="700" y="894" fill="#e9e2dc" font-size="15" opacity="0.7">izribja  izribja  izribja  izribʒa  izribʒa  izlibja</text>
+<text x="60" y="924" fill="#8a8590" font-size="16">star</text>
+<text x="200" y="924" fill="#d8a7b1" font-size="18">*viːnxem</text>
+<text x="400" y="924" fill="#9fb8a3" font-size="18">*viːnxem ✓</text>
+<text x="700" y="924" fill="#e9e2dc" font-size="15" opacity="0.7">viːŋxem  viːŋxem  viːnxem  vinxem  viŋxem  viːnxe</text>
+<text x="60" y="954" fill="#8a8590" font-size="16">river</text>
+<text x="200" y="954" fill="#d8a7b1" font-size="18">*lixos</text>
+<text x="400" y="954" fill="#9fb8a3" font-size="18">*lixos ✓</text>
+<text x="700" y="954" fill="#e9e2dc" font-size="15" opacity="0.7">lixo  lixo  lixoh  lixos  lixos  lixos</text>
+<text x="60" y="984" fill="#8a8590" font-size="16">ash</text>
+<text x="200" y="984" fill="#d8a7b1" font-size="18">*vɛsheθqro</text>
+<text x="400" y="984" fill="#9fb8a3" font-size="18">*vɛsheθqro ✓</text>
+<text x="700" y="984" fill="#e9e2dc" font-size="15" opacity="0.7">vɛseθqro  vɛseθqro  vɛshefqro  vesesqro  veshesqro  vesheθqlo</text>
+<text x="60" y="1014" fill="#8a8590" font-size="16">bone</text>
+<text x="200" y="1014" fill="#d8a7b1" font-size="18">*aʊlkaxaʊn</text>
+<text x="400" y="1014" fill="#9fb8a3" font-size="18">*aʊlkaxaʊn ✓</text>
+<text x="700" y="1014" fill="#e9e2dc" font-size="15" opacity="0.7">oːlkaxoːn  oːlkaxoːn  aʊlkaxaʊn  aʊlkaxaʊn  olkaxon  aʊlkaxaʊ</text>
+<text x="60" y="1044" fill="#8a8590" font-size="16">eye</text>
+<text x="200" y="1044" fill="#d8a7b1" font-size="18">*xilhut</text>
+<text x="400" y="1044" fill="#9fb8a3" font-size="18">*xilhut ✓</text>
+<text x="700" y="1044" fill="#e9e2dc" font-size="15" opacity="0.7">xilut  xilut  xilhut  xilut  xilhut  xilhut</text>
+<text x="60" y="1074" fill="#8a8590" font-size="16">hand</text>
+<text x="200" y="1074" fill="#d8a7b1" font-size="18">*tue</text>
+<text x="400" y="1074" fill="#9fb8a3" font-size="18">*tue ✓</text>
+<text x="700" y="1074" fill="#e9e2dc" font-size="15" opacity="0.7">tue  tue  tue  tue  tue  tue</text>
+<text x="60" y="1104" fill="#8a8590" font-size="16">blood</text>
+<text x="200" y="1104" fill="#d8a7b1" font-size="18">*qovwu</text>
+<text x="400" y="1104" fill="#9fb8a3" font-size="18">*qovwu ✓</text>
+<text x="700" y="1104" fill="#e9e2dc" font-size="15" opacity="0.7">qovwu  qovwu  qovwu  qovwu  qovwu  qovwu</text>
+<text x="60" y="1134" fill="#8a8590" font-size="16">moon</text>
+<text x="200" y="1134" fill="#d8a7b1" font-size="18">*ninxveʃkre</text>
+<text x="400" y="1134" fill="#9fb8a3" font-size="18">*ninxveʃkre ✓</text>
+<text x="700" y="1134" fill="#e9e2dc" font-size="15" opacity="0.7">niŋxveʃkre  niŋxveʃkre  ninxveʃkre  ninxveʃkre  niŋxveʃkre  ninxveʃkle</text>
+<text x="60" y="1164" fill="#8a8590" font-size="16">night</text>
+<text x="200" y="1164" fill="#d8a7b1" font-size="18">*θimθkel</text>
+<text x="400" y="1164" fill="#9fb8a3" font-size="18">*θimθkel ✓</text>
+<text x="700" y="1164" fill="#e9e2dc" font-size="15" opacity="0.7">θimθkel  θimθkel  fimfkel  simskel  simskel  θimθkel</text>
+<text x="60" y="1194" fill="#8a8590" font-size="16">salt</text>
+<text x="200" y="1194" fill="#d8a7b1" font-size="18">*ʃluziʃwa</text>
+<text x="400" y="1194" fill="#9fb8a3" font-size="18">*ʃluziʃwa ✓</text>
+<text x="700" y="1194" fill="#e9e2dc" font-size="15" opacity="0.7">ʃluziʃwa  ʃluziʃwa  luziʃwa  ʃluziʃwa  ʃluziʃwa  ʃluziʃwa</text>
+<text x="60" y="1302" fill="#e9e2dc" font-size="17">comparative method <tspan fill="#9fb8a3">100%</tspan> exact · majority vote <tspan fill="#c48b9f">92%</tspan> · tree 4/4 clades recovered</text>
+</svg>

@@ -1,0 +1,37 @@
+daughters · seed 'ash' · 6 languages · 40 words
+
+the true history (hidden from the reconstruction)
+*Proto-Qurwenyan
+├─ [t d s > tʃ dʒ ʃ / _[+front]]  [θ ð > t d]  ┐
+│  ├─ [V > ∅ / C_#]  [a > ɔ]  Aa
+│  └─ [r > l]  ┐
+│     ├─ [x > h / #_]  [eɪ aʊ > e o]  [q χ > k x]  Kethyol
+│     └─ [V > ∅ / C_#]  Thremel
+└─ [l > r]  [ɛ ɔ > e o / _[+nasal]]  [V > ∅ / VC_CV]  ┐
+   ├─ [e o > i u]  [k g > tʃ dʒ / _[+front]]  [Vː > V]  ┐
+   │  ├─ [n m > ∅ ∅ / _#]  Qiishtarq
+   │  └─ [w j > v ʒ]  [s f > h h / _C]  [s f > h h / _#]  Valwe
+   └─ [p t k s θ > b d g z ð / V_V]  [e o > i u / _[+nasal]]  [o > u]  Beithpae
+
+         *truth       Aa          Kethyol    Thremel     Qiishtarq   Valwe       Beithpae     *reconstructed
+water    *trornerulʃ  trornerulʃ  tlolnelulʃ tlolnelulʃ  trurnirurʃ  trurnirurʃ  trurnerurʃ   *trornerurʃ  ✗
+fire     *zuθnɛ       zutnɛ       zutnɛ      zutnɛ       zuθnɛ       zuθnɛ       zuθnɛ        *zuθnɛ  ✓
+stone    *kijun       kijun       kijun      kijun       tʃiju       tʃiʒun      kijun        *kijun  ✓
+moth     *nokata      nokɔt       nokata     nokat       nukta       nukta       nukta        *nokata  ✓
+star     *wuʃren      wuʃren      wuʃlen     wuʃlen      wuʃri       vuʃrin      wuʃrin       *wuʃren  ✓
+river    *vaqnur      vɔqnur      vaknul     vaqnul      vaqnur      vaqnur      vaqnur       *vaqnur  ✓
+ash      *niθxasi     nitxɔʃ      nitxaʃi    nitxaʃ      niθxasi     niθxasi     niθxazi      *niθxasi  ✓
+bone     *qiʃunθbi    qiʃuntb     kiʃuntbi   qiʃuntb     qiʃunθbi    qiʃunθbi    qiʃunθbi     *qiʃunθbi  ✓
+eye      *suʃreluːl   suʃreluːl   suʃleluːl  suʃleluːl   suʃrirur    suʃrirur    suʃreruːr    *suʃreruːr  ✗
+hand     *kedreqθulq  kedreqtulq  kedlektulk kedleqtulq  tʃidriqθurq tʃidriqθurq kedreqθurq   *kedreqθurq  ✗
+blood    *klaper      klɔper      klapel     klapel      krapir      krapir      kraber       *kraper  ✗
+moon     *ravarpor    rɔvɔrpor    lavalpol   lavalpol    ravarpur    ravarpur    ravarpur     *ravarpor  ✓
+night    *puxre       puxr        puxle      puxl        puxri       puxri       puxre        *puxre  ✓
+salt     *wamʃeɪqxeɪs wɔmʃeɪqxeɪs wamʃekxes  wamʃeɪqxeɪs wamʃeɪqxeɪs vamʃeɪqxeɪh wamʃeɪqxeɪs  *wamʃeɪqxeɪs  ✓
+wind     *vedliqit    vedliqit    vedlikit   vedliqit    vidriqit    vidriqit    vedriqit     *vedriqit  ✗
+tree     *pekiwe      pekiw       pekiwe     pekiw       pikwi       pikvi       pekwe        *pekiwe  ✓
+… 24 more
+
+family tree   4/4 clades recovered (parsimony + directional rooting)
+comparative     60% words exact · 99.2% segments  (inferred tree + Sankoff)
+majority vote   52% words exact · 97.5% segments  (baseline)

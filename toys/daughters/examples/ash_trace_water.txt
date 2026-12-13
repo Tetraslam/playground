@@ -1,0 +1,13 @@
+'water' through time
+trornerulʃ  Proto-Qurwenyan
+├─ trornerulʃ
+│  ├─ trornerulʃ  Aa
+│  └─ tlolnelulʃ                  ← r > l
+│     ├─ tlolnelulʃ  Kethyol
+│     └─ tlolnelulʃ  Thremel
+└─ trornerurʃ                  ← l > r
+   ├─ trurnirurʃ                  ← e o > i u
+   │  ├─ trurnirurʃ  Qiishtarq
+   │  └─ trurnirurʃ  Valwe
+   └─ trurnerurʃ  Beithpae        ← o > u
+reconstructed: *trornerurʃ

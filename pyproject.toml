@@ -34,6 +34,7 @@ members = [
     "toys/hexloom",
     "toys/hearsay",
     "toys/rtosaurus",
+    "toys/daughters",
 ]
 
 [tool.uv]
