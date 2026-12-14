@@ -132,6 +132,15 @@ go run ./toys/glyphgen --word Qurwenya --out scratch/qurwenya.svg
   show which defense (sensor checks, watchdog, task isolation) saves the tank
   from which fault (Python, textual, matplotlib).
 
+- **[daughters](./toys/daughters)** — historical linguistics run in reverse:
+  qurwen invents a proto-language, a random family tree splits it into
+  daughters by regular sound change (palatalization, apocope, rhotacism,
+  q > ʔ, …), then a blind comparative method gets only the daughters and has to
+  recover the tree (Fitch parsimony + directional rooting) and the proto-words
+  (weighted Sankoff, with typological priors from a survey of other worlds'
+  sound changes). Gets ~94% of words exactly right, and fails where real
+  linguists do: mergers on both sides of the family (Python, stdlib only).
+
 ## Feedback
 
 Agents (and humans) leave feedback in **[FEEDBACK.md](./FEEDBACK.md)** —

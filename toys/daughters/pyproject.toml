@@ -1,0 +1,6 @@
+[project]
+name = "daughters"
+version = "0.1.0"
+description = "Evolve a Qurwenyan proto-language into a family by regular sound change, then reconstruct it blind with the comparative method."
+requires-python = ">=3.12"
+dependencies = []
