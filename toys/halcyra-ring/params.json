@@ -1,0 +1,1 @@
+{"root":"/home/tetraslam/Programming/playground/toys/halcyra-ring","layout":{"breakDist":250,"heroScreen":[0.55,-0.08,150],"heroRoll":0.5,"heroScale":2.8},"cam":{"loc":[120,-60,40],"target":[-260,420,-150],"lens":20,"roll":-6},"exposure":-0.3,"fireEmitBase":450,"fireEnergy":3E+6,"fireDensity":1.0,"winHeg":4,"winRing":2.5,"ringLight":4,"hegEngine":22,"winDensity":0.014}
