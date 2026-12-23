@@ -1,6 +1,28 @@
 # Battle of Orinda (12 ABY)
 
-A procedural 3D Cycles GPU render of the **Battle of Orinda (12 ABY / 48:2)** from *Star Wars Legends* — one of the very few recorded duels between two 19-kilometer *Executor*-class Star Dreadnoughts, never adapted to live-action, animation, or a major game cinematic.
+A procedural Blender 5.3 Cycles OPTIX GPU **4-minute animated short film** (`1920×804` 2.39:1 Panavision Cinemascope, 24 fps, 5,760 frames, 21 shots, 82-stem 48 kHz mastered audio) and high-resolution hero still series of the **Battle of Orinda (12 ABY / 48:2)** from *Star Wars Legends* — one of the very few recorded duels between two 19-kilometer *Executor*-class Star Dreadnoughts, never adapted to live-action, animation, or a major game cinematic.
+
+![ORINDA (12 ABY) — 20s Animated Highlight Reel](./examples/film_highlight.webp)
+
+![ORINDA (12 ABY) — 12-Shot Film Storyboard Sheet](./examples/film_storyboard_sheet.jpg)
+
+## The Short Film: *ORINDA (12 ABY)*
+
+- **Runtime**: `04:00.00` (`5,760` frames @ `24 fps`, `1920×804` 2.39:1 Cinemascope)
+- **Local master**: `renders/battle_of_orinda_film.mp4` (gitignored, 166 MB H.264/AAC)
+- **Structure**: 21 procedural 3D shots across 5 Acts:
+  1. **Act I — The Approach (`0:00–0:44`, Shots 01–05)**: Opening title drift over Orinda, *Reaper* & three *ISD-II*s eclipsing Orinda's moon with motion-blurred 181st TIE Interceptor patrol, Admiral Pellaeon on *Reaper*'s command bridge before the cyan 3D holographic table, Wedge Antilles's New Republic fleet (*Lusankya*, intact *Endurance*, *MC80B*, Assault Frigate) breaking over Orinda's limb, and Rogue Squadron's three rigged T-65 X-wings locking S-foils into ±18° attack position live on camera.
+  2. **Act II — Clash of the Dreadnoughts (`0:44–1:34`, Shots 06–10)**: First *Reaper* vs. *Lusankya* emerald/crimson/cyan-ion broadside exchange, *Lusankya*'s red-alert bridge under green turbolaser strobe & camera shake, ten crimson-striped 181st TIE Interceptors diving from *Reaper*'s shadow, high-speed dogfight skimming the *MC80B*'s organic dorsal blisters, and Pellaeon snapping six red holographic Interdictor spheres onto *Reaper*'s tactical table.
+  3. **Act III — The Ambush & Fall of the *Endurance* (`1:34–2:34`, Shots 11–15)**: Admiral Rogriss's *Dominion* and six *Immobilizer 418* Interdictors snapping out of hyperspace in cyan-white pseudomotion streaks, *Endurance* caught in converged green crossfire, Wedge's red-alert bridge watching *Endurance* burn outside the viewport, *Endurance* physically fracturing midships inside an expanding volumetric fireball / oblique shockwave ring / 72 tumbling hull shards, and our living 24 fps wide hero Battle of Orinda panorama.
+  4. **Act IV — Rogue Squadron's Breakout Run (`2:34–3:26`, Shots 16–19)**: Rogue Leader Tycho Celchu's T-65 X-wing cockpit POV (angular canopy struts + 1977 vector CRT targeting reticle charging Interdictor #1's pulsing cyan globes), high-speed 181st TIE Interceptor chase, twin proton torpedo impact triggering electric-cyan gravity-well collapse, and *Lusankya* + New Republic escorts elongating into blinding motion-blurred hyperspace jumps.
+  5. **Act V — Imperial Shadow Over Orinda (`3:26–4:00`, Shots 20–21)**: Haunting 22-second pullback across *Endurance*'s drifting wreckage as *Reaper*, *Dominion*, and three *ISD-II*s claim orbital blockade formation over Orinda, fading cleanly into end credits.
+- **Audio, Music & Voice Cast (82 Verified Zero-Clip Stems in Native `ba edit`)**:
+  - **Score**: 5 bespoke symphonic orchestral movements (`elevenlabs/music/v2.5`, 48 kHz instrumental) with a fixed `-3.2 dB @ 2.4 kHz` vocal pocket (zero pumping).
+  - **Cast (18 lines, `elevenlabs/tts/eleven-v4`, STT-verified)**: Gilad Pellaeon (`George`), Wedge Antilles (`Chris`), Admiral Areta Bell (`Sarah`), Tycho Celchu (`Callum`), Admiral Teren Rogriss (`Bill`), Colonel Turr Phennir (`Daniel`) — processed with bespoke bridge command, pilot helmet radio bandpass, distressed carrier comlink, and holocomm EQ chains.
+  - **SFX**: 18 bespoke sci-fi SFX (`elevenlabs/sound-effects/v3`) placed across 59 frame-locked cues with stereo panning and Doppler shifts (`sfx_sfoils_lock` at Shot 05 f44, `sfx_hyperspace_revert` at Shot 11 f24, `sfx_comms_static_cut` + `sfx_endurance_explosion` at Shot 14 f80/f88, `sfx_proton_torpedo_launch` + `sfx_interdictor_collapse` at Shot 18 f48/f120, `sfx_hyperspace_jump` at Shot 19 f132/f214).
+  - **Master Verification (`ba edit verify --stems`)**: `-15.98 LUFS` integrated loudness (BS.1770-4 / EBU R128), `-1.75 dBTP` true peak ceiling, `0` sample A/V lag, `0` duck events.
+
+## High-Resolution Hero Stills
 
 ![Battle of Orinda — Hero 2.39:1 Anamorphic Render](./examples/battle_of_orinda_hero.png)
 
@@ -64,6 +86,28 @@ ba --session orinda script \
 
 # 4. Shut down session to release GPU memory
 ba --session orinda session.shutdown
+```
+
+### Rebuild the 4-Minute Film (`scripts/film/`)
+
+```bash
+# 1. Preview any individual shot (3-frame Cycles GPU lookdev contact sheet)
+ba --session film script \
+  --root "$PWD/toys/battle-of-orinda" \
+  --module_paths "$PWD/toys/battle-of-orinda/scripts:$PWD/toys/battle-of-orinda/scripts/film" \
+  --params '{"mode":"preview","samples":24}' \
+  toys/battle-of-orinda/scripts/film/shots/shot_14.js
+
+# 2. Render approved shot sequences on Cycles OPTIX GPU
+toys/battle-of-orinda/scripts/film/render_batch.sh shot_01:168:64 shot_02:240:32 ...
+
+# 3. Generate native ba edit conform & 82-stem mix manifests, conform, mix & verify
+node toys/battle-of-orinda/scripts/film/generate_edit_manifests.mjs
+REEL="$PWD/toys/battle-of-orinda/renders/film/reel"
+ba edit conform --project "$REEL" --args "@$REEL/conform.json"
+ba edit apply   --project "$REEL" --rev 0 --id orinda_master_mix --ops "@$REEL/mix_ops.json"
+ba edit build   --project "$REEL" --rev 1
+ba edit verify  --project "$REEL" --rev 1 --stems
 ```
 
 ### Render Settings
