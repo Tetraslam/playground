@@ -140,6 +140,13 @@ go run ./toys/glyphgen --word Qurwenya --out scratch/qurwenya.svg
   (weighted Sankoff, with typological priors from a survey of other worlds'
   sound changes). Gets ~94% of words exactly right, and fails where real
   linguists do: mergers on both sides of the family (Python, stdlib only).
+- **[battle-of-orinda](./toys/battle-of-orinda)** — procedural Blender 5.3
+  Cycles GPU fan-art render of the unadapted *Star Wars Legends* Battle of
+  Orinda (12 ABY): *Reaper* vs. *Lusankya* (dual 19 km *Executor*-class Star
+  Dreadnoughts), *Dominion*, three *ISD-II*s, six *Immobilizer 418*
+  Interdictors, the shattering fleet carrier *Endurance*, an *MC80B* Mon
+  Calamari cruiser, Rogue Squadron X-wings, and 181st TIE Interceptors over
+  Orinda's sunlit atmospheric limb (Baku Psychoscript + Sakuga textures).
 
 ## Feedback
 
