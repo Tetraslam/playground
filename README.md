@@ -90,9 +90,6 @@ go run ./toys/glyphgen --word Qurwenya --out scratch/qurwenya.svg
   map: phonoscape's phonology→terrain math drives a vertex-colored Blender
   mesh with sea level, biome palette, and sky tint from the word (Python + bpy
   — the repo's first Blender toy, and the reference for the pattern).
-- **[halcyra-ring](./toys/halcyra-ring)** — an original space-opera fleet battle:
-  a lance-dreadnought severs an orbital shipyard over a storm-ocean world.
-  Ships are code, laid out in screen space, rendered in Cycles via Baku.
 - **[sunforge](./toys/sunforge)** — a Dyson shell under construction, watched
   for two minutes from a freighter window: a construction CA on a ~40k-cell
   Goldberg lattice + drone swarms + an event timeline drives one continuous
