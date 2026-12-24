@@ -141,14 +141,16 @@ go run ./toys/glyphgen --word Qurwenya --out scratch/qurwenya.svg
   sound changes). Gets ~94% of words exactly right, and fails where real
   linguists do: mergers on both sides of the family (Python, stdlib only).
 - **[battle-of-orinda](./toys/battle-of-orinda)** — procedural Blender 5.3
-  Cycles OPTIX GPU **4-minute 2.39:1 Cinemascope animated short film**
-  (5,760 frames, 21 shots across 5 acts, rigged S-foils, bridge & X-wing
-  cockpit interiors, hyperspace reversions/jumps, volumetric *Endurance*
-  breakup, 82-stem `-16 LUFS` mastered audio with 6-character voice cast &
-  5-movement orchestral score) plus hero stills of the unadapted *Star Wars
-  Legends* Battle of Orinda (12 ABY): *Reaper* vs. *Lusankya*, *Dominion*,
-  *ISD-II*s, *Immobilizer 418* Interdictors, *MC80B*, Rogue Squadron X-wings,
-  and 181st TIE Interceptors (Baku Psychoscript + `ba edit` + Sakuga).
+  Cycles GPU **4-minute 2.39:1 Cinemascope theatrical animated short film**
+  (v2: 5,760 frames @ 80–128 samples rendered on Modal NVIDIA L40S GPUs, 21
+  shots across 5 acts, 1.14M-tri *Executor* SSDs *Reaper* & *Lusankya*,
+  *Dominion*, *ISD-II*s, iris-shuttered *Immobilizer 418* Interdictors,
+  fracturable *Endurance* with 6 parked hangar fighters, 217k-face *MC80B*,
+  rigged X-wings with Rebel pilots, 181st TIE Interceptors, panoramic Command
+  Bridges & retro-CRT X-wing cockpit POV, 4D volumetric explosions, 82-stem
+  `-16 LUFS` J-cut mastered audio, 33³ film LUT + 35mm grain) of the unadapted
+  *Star Wars Legends* Battle of Orinda (12 ABY) (Baku Psychoscript + `ba edit`
+  + Modal + Sakuga).
 
 ## Feedback
 
